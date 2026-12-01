@@ -77,6 +77,10 @@ This demonstrates how firmware connects an input event to an output action.
 - Conditional statements
 - Input-to-output control
 
+## Project Demonstration
+
+![ESP32 Button-Controlled LED](images/button-led-circuit.jpg)
+
 ## Source Code
 
 See [`ESP32_Button_Led.ino`](ESP32_Button_Led.ino).
